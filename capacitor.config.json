@@ -1,0 +1,8 @@
+{
+  "appId": "com.kalyantravel.gps",
+  "appName": "Kalyan Travel",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
